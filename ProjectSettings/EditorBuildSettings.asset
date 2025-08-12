@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UHW/Scene/TitleScene.unity
+    guid: 59e447298cac5f847a5a51f70ae57054
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage1.unity
+    guid: 36debe5dbd016fc48b077b6eb11c9436
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage2.unity
+    guid: 84f0dc59f40a3034697832ae61d43549
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage 3.unity
+    guid: 02a8bc8debaf72a46bf635a33035998f
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage 4.unity
+    guid: 4c5c4ca002dea7946830eb3fc94097e8
+  - enabled: 1
+    path: Assets/Scenes/RealStage/5_stage.unity
+    guid: 811e23992a1e6c045960643cddaccbea
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage6.unity
+    guid: 3e3a004528a1ee449b62fe2af5bdbca1
+  - enabled: 1
+    path: Assets/Scenes/RealStage/Stage8.unity
+    guid: 5ded7d93fe7105b49a5127aac15763f4
+  - enabled: 1
+    path: Assets/Scenes/RealStage/7_stage.unity
+    guid: 7b5e975927495494f8181b8d01f78832
+  - enabled: 1
+    path: Assets/Scenes/UHW/Scene/StageUI.unity
+    guid: 68b4a0e5bb2f19f47896df61c5ced081
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

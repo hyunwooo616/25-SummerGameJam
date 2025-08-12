@@ -1,0 +1,25 @@
+using UnityEngine;
+
+public class ArrowLeft : MonoBehaviour
+{
+    private Rigidbody2D _rb;
+
+    private void Awake()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+    }
+
+    private void FixedUpdate()
+    {
+        _rb.linearVelocity = Vector2.left * 20;
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            gameObject.SetActive(false);
+        }
+
+    }
+}
